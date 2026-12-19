@@ -1,5 +1,4 @@
-/** The three case studies, in the order every list shows them. Club events
- *  leads: it is the closest to event software. */
+/** Case studies in portfolio order. The course UX study has its own format. */
 export interface CaseStudy {
   slug: string;
   href: string;
@@ -8,8 +7,8 @@ export interface CaseStudy {
   summary: string;
   /** What a product reader gets from it, for /product/. */
   product: string;
-  /** What an engineering reader gets from it, for /engineering/. */
-  engineering: string;
+  /** The engineering half, when the study covers shipped systems. */
+  engineering?: string;
   /** Short labels for what the case covers. */
   covers: readonly string[];
   /** The picture on the home page's card, taken from the study's own page. */
@@ -69,6 +68,22 @@ export const caseStudies: readonly CaseStudy[] = [
       width: 600,
       height: 836,
       alt: "Neetter's Add to my games window on iPhone for Ghost of Yotei, with Completed selected.",
+    },
+  },
+  {
+    slug: "neetter-ux-case-study",
+    href: "/work/neetter-ux-case-study/",
+    title: "Neetter UX case study",
+    summary:
+      "A semester of UX research, AI-assisted prototyping, moderated testing and redesign, from initial observations to a verified final prototype.",
+    product:
+      "Five early task sessions, two interviews, four final usability sessions, and the design decisions behind clearer game tracking, reviews and private messages.",
+    covers: ["UX research", "Prototyping", "Usability testing", "AI-assisted design"],
+    image: {
+      src: "/images/neetter-ux/refined-home.webp",
+      width: 1440,
+      height: 726,
+      alt: "The refined desktop Neetter prototype, with a Following feed, labeled navigation, and an active game record.",
     },
   },
 ];

@@ -40,7 +40,7 @@ export default function Home() {
             <h2 id="studies-title" className="h2">
               Case studies
             </h2>
-            <p>Each one has a product half and an engineering half. Read either, or both.</p>
+            <p>Product and engineering decisions from shipped work, plus a full UX design and research case study.</p>
           </div>
           <CaseStudyCards />
         </section>

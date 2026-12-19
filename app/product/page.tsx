@@ -5,7 +5,7 @@ import { pageMeta } from "@/content/meta";
 export const metadata = pageMeta({
   title: "Product",
   description:
-    "Rei Zhang's product work at Neetter: user research, decisions written down with their reasons, gated launches, and the results. Three case studies, product side first.",
+    "Rei Zhang's product work at Neetter: user research, decisions written down with their reasons, gated launches, and the results. Case studies in product development and UX.",
   path: "/product/",
 });
 
@@ -72,8 +72,8 @@ export default function ProductPage() {
           <h1 className="h1">Product work</h1>
           <p className="lede">
             I find the problem with the people who have it, write the decision down with its
-            options, and hold a launch until a number says it’s ready. Each case study below opens
-            on its product half.
+            options, and hold a launch until a number says it’s ready. The case studies below cover
+            the product decisions and my UX research and design process.
           </p>
           <ContactRow />
         </header>
@@ -84,8 +84,7 @@ export default function ProductPage() {
               Case studies
             </h2>
             <p>
-              Each has the problem, what users showed, the decision and why, what shipped, and the
-              result.
+              See what users showed, the decisions that followed, and how I evaluated the outcome.
             </p>
           </div>
           <CaseStudyEntries half="product" />

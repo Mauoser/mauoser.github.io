@@ -167,6 +167,11 @@ export default function UsabilityStudy() {
                 status now says what it means, the log window asks before discarding a change,
                 and games are added by platform family.
               </p>
+              <p>
+                My <a href="/work/neetter-ux-case-study/">UX case study</a> follows the course project
+                from this early research through wireframes, a separate moderated study of the
+                Stitch prototype, and its final redesign.
+              </p>
               <figure className="figure figure--split">
                 <img
                   className="phone-shot"
