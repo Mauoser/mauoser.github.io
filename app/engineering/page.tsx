@@ -3,6 +3,7 @@ import { ArrowUpRight } from "@/components/Icons";
 import { Page } from "@/components/SiteChrome";
 import { pageMeta } from "@/content/meta";
 import { site } from "@/content/site";
+import { newTab } from "@/components/newTab";
 
 export const metadata = pageMeta({
   title: "Engineering",
@@ -146,7 +147,7 @@ export default function EngineeringPage() {
               Neetter’s code is private. Roomalize, and this site, are public on GitHub.
             </p>
             <p>
-              <a className="text-link" href={site.github}>
+              <a className="text-link" href={site.github} {...newTab}>
                 github.com/Mauoser
                 <ArrowUpRight className="arrow" />
               </a>

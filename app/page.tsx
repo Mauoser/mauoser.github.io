@@ -3,6 +3,7 @@ import { WithArrow } from "@/components/Icons";
 import { Page } from "@/components/SiteChrome";
 import { pageMeta } from "@/content/meta";
 import { neetter, proof, site } from "@/content/site";
+import { newTab } from "@/components/newTab";
 
 export const metadata = pageMeta({ description: site.description, path: "/" });
 
@@ -26,7 +27,7 @@ export default function Home() {
             <span className="line">{site.headlineLines[1]}</span>
           </h1>
           <p className="lede">
-            <a href={neetter.url}>Neetter</a> is a social network for gamers, live on the web,
+            <a href={neetter.url} {...newTab}>Neetter</a> is a social network for gamers, live on the web,
             the App Store and Google Play. I run its research, decide what it builds, and build
             it: the web app, the iOS and Android apps, and the API behind them.
           </p>

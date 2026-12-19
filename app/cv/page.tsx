@@ -1,6 +1,7 @@
 import { Page } from "@/components/SiteChrome";
 import { pageMeta } from "@/content/meta";
 import { site } from "@/content/site";
+import { newTab } from "@/components/newTab";
 
 export const metadata = pageMeta({
   title: "CV",
@@ -21,7 +22,7 @@ export default function CV() {
               <a href="tel:+17815261296">(781) 526-1296</a> |{" "}
               <a href={`mailto:${site.email}`}>{site.email}</a> | Boston, MA
               | <a href="https://zenrei.me">zenrei.me</a> |{" "}
-              <a href="https://linkedin.com/in/zenrei">linkedin.com/in/zenrei</a>
+              <a href="https://linkedin.com/in/zenrei" {...newTab}>linkedin.com/in/zenrei</a>
             </p>
           </header>
 
@@ -61,7 +62,7 @@ export default function CV() {
             <div className="cv-item">
               <div className="cv-item-head">
                 <p className="role-title">
-                  Neetter — <a href="https://neetter.com">neetter.com</a>
+                  Neetter — <a href="https://neetter.com" {...newTab}>neetter.com</a>
                 </p>
                 <p className="role-dates">May 2026 – Present</p>
               </div>
@@ -146,7 +147,7 @@ export default function CV() {
             <div className="cv-item">
               <div className="cv-item-head">
                 <p className="role-title">
-                  Roomalize — <a href="https://roomalize.vercel.app">roomalize.vercel.app</a>
+                  Roomalize — <a href="https://roomalize.vercel.app" {...newTab}>roomalize.vercel.app</a>
                 </p>
                 <p className="role-dates">Jan 2026 – Apr 2026</p>
               </div>

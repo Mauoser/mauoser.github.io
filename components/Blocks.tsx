@@ -3,6 +3,7 @@ import { roles, schools } from "@/content/experience";
 import { neetter, roomalize, site } from "@/content/site";
 
 import { ArrowRight, ArrowUpRight, WithArrow } from "./Icons";
+import { newTab } from "./newTab";
 
 /** Resume, LinkedIn, Email, GitHub: the same four everywhere, as one row of
  *  buttons. Resume is the solid one. */
@@ -16,7 +17,7 @@ export function ContactRow() {
         </a>
       </li>
       <li>
-        <a className="cell" href={site.linkedin}>
+        <a className="cell" href={site.linkedin} {...newTab}>
           LinkedIn
           <ArrowUpRight />
         </a>
@@ -27,7 +28,7 @@ export function ContactRow() {
         </a>
       </li>
       <li>
-        <a className="cell" href={site.github}>
+        <a className="cell" href={site.github} {...newTab}>
           GitHub
           <ArrowUpRight />
         </a>
@@ -137,7 +138,7 @@ export function ProjectList({ headingLevel = 3 }: { headingLevel?: 2 | 3 }) {
         </p>
         <p className="meta">Founder · Product &amp; Engineering · {neetter.dates}</p>
         <p className="meta">{neetter.stack}</p>
-        <a className="text-link" href={neetter.url}>
+        <a className="text-link" href={neetter.url} {...newTab}>
           neetter.com
           <ArrowUpRight />
         </a>
@@ -158,11 +159,11 @@ export function ProjectList({ headingLevel = 3 }: { headingLevel?: 2 | 3 }) {
         <p className="meta">Creator &amp; Developer · {roomalize.dates}</p>
         <p className="meta">{roomalize.stack}</p>
         <p className="inline-links">
-          <a className="text-link" href={roomalize.url}>
+          <a className="text-link" href={roomalize.url} {...newTab}>
             roomalize.vercel.app
             <ArrowUpRight />
           </a>
-          <a className="text-link" href={roomalize.repo}>
+          <a className="text-link" href={roomalize.repo} {...newTab}>
             Source on GitHub
             <ArrowUpRight />
           </a>
@@ -182,7 +183,7 @@ export function RoleList({ bullets }: { bullets: Readonly<Record<string, readonl
           <div>
             <p className="role-title">{role.title}</p>
             <p className="role-org">
-              {role.orgUrl ? <a href={role.orgUrl}>{role.org}</a> : role.org} · {role.place}
+              {role.orgUrl ? <a href={role.orgUrl} {...newTab}>{role.org}</a> : role.org} · {role.place}
             </p>
             {bullets[role.org] && (
               <ul>
