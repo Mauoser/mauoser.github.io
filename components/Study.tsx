@@ -95,7 +95,7 @@ export function NextUp({ slug }: { slug: string }) {
         </a>
       </div>
       <div>
-        <p className="label">All three, by half</p>
+        <p className="label">More work</p>
         <p className="inline-links">
           <a className="text-link" href="/product/">
             Product

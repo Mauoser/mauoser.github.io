@@ -39,7 +39,7 @@ export function ContactRow() {
 
 const two = (i: number) => String(i + 1).padStart(2, "0");
 
-/** The three case studies as cards, each with a picture from its study. The
+/** The case studies as cards, each with a picture from its study. The
  *  first, club events, also says what each half covers. Each card is one link. */
 export function CaseStudyCards() {
   return (
@@ -56,7 +56,7 @@ export function CaseStudyCards() {
               </a>
             </h3>
             <p className="index-summary">{study.summary}</p>
-            {i === 0 && (
+            {i === 0 && study.engineering && (
               <dl className="index-halves">
                 <div>
                   <dt>Product</dt>
@@ -92,9 +92,10 @@ export function CaseStudyCards() {
 
 /** The case studies as an index for an entry page, each row linking to one half. */
 export function CaseStudyEntries({ half }: { half: "product" | "engineering" }) {
+  const studies = caseStudies.filter((study) => half === "product" || study.engineering);
   return (
     <ol className="index">
-      {caseStudies.map((study, i) => (
+      {studies.map((study, i) => (
         <li key={study.slug} className="index-row">
           <span className="index-num" aria-hidden="true">
             {two(i)}
@@ -104,9 +105,9 @@ export function CaseStudyEntries({ half }: { half: "product" | "engineering" }) 
             <p className="index-summary">
               {half === "product" ? study.product : study.engineering}
             </p>
-            <a className="text-link row-link" href={`${study.href}#${half}`}>
+            <a className="text-link row-link" href={study.engineering ? `${study.href}#${half}` : study.href}>
               <WithArrow
-                text={half === "product" ? "Read the product side" : "Read the engineering side"}
+                text={study.engineering ? (half === "product" ? "Read the product side" : "Read the engineering side") : "Read the UX case study"}
               />
             </a>
           </div>
@@ -138,10 +139,15 @@ export function ProjectList({ headingLevel = 3 }: { headingLevel?: 2 | 3 }) {
         </p>
         <p className="meta">Founder · Product &amp; Engineering · {neetter.dates}</p>
         <p className="meta">{neetter.stack}</p>
-        <a className="text-link" href={neetter.url} {...newTab}>
-          neetter.com
-          <ArrowUpRight />
-        </a>
+        <p className="inline-links">
+          <a className="text-link" href={neetter.url} {...newTab}>
+            neetter.com
+            <ArrowUpRight />
+          </a>
+          <a className="text-link" href="/work/neetter-ux-case-study/">
+            <WithArrow text="UX case study" />
+          </a>
+        </p>
       </li>
       <li className="project">
         <div className="project-shot">
