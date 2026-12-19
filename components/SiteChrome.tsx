@@ -2,6 +2,7 @@ import { site } from "@/content/site";
 
 import { ArrowUpRight } from "./Icons";
 import { ThemeToggle } from "./ThemeToggle";
+import { newTab } from "./newTab";
 
 export type NavKey = "home" | "product" | "engineering" | "cv" | "work" | "other";
 
@@ -47,13 +48,13 @@ export function SiteFooter() {
           </a>
           <ul className="footer-links" aria-label="Elsewhere">
             <li>
-              <a href={site.linkedin}>
+              <a href={site.linkedin} {...newTab}>
                 LinkedIn
                 <ArrowUpRight />
               </a>
             </li>
             <li>
-              <a href={site.github}>
+              <a href={site.github} {...newTab}>
                 GitHub
                 <ArrowUpRight />
               </a>
