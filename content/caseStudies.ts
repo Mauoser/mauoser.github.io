@@ -12,6 +12,8 @@ export interface CaseStudy {
   engineering: string;
   /** Short labels for what the case covers. */
   covers: readonly string[];
+  /** The picture on the home page's card, taken from the study's own page. */
+  image: { src: string; width: number; height: number; alt: string };
 }
 
 export const caseStudies: readonly CaseStudy[] = [
@@ -26,6 +28,12 @@ export const caseStudies: readonly CaseStudy[] = [
     engineering:
       "Serializable transactions, so ten people racing for three places leave three going and seven waiting, and reminders that go out once across retries and deploys.",
     covers: ["RSVPs", "Waitlists", "Approval", "Repeating events", ".ics", "Reminders"],
+    image: {
+      src: "/images/club-events-diagram.webp",
+      width: 2000,
+      height: 1098,
+      alt: "The study's diagram of where a press of Going lands: one serializable transaction that refuses, makes a request, takes a place, or joins the waitlist.",
+    },
   },
   {
     slug: "bring-your-games",
@@ -38,6 +46,12 @@ export const caseStudies: readonly CaseStudy[] = [
     engineering:
       "Account links a forwarded sign-in link can’t hijack, a daily sync on a shared API budget, and matching titles to the IGDB catalogue by store ids.",
     covers: ["Account linking", "Library sync", "Catalogue matching"],
+    image: {
+      src: "/images/home-your-games.webp",
+      width: 600,
+      height: 900,
+      alt: "Neetter's Home on iPhone, with a Playing now row and a backlog row under Your games.",
+    },
   },
   {
     slug: "usability-study",
@@ -50,5 +64,11 @@ export const caseStudies: readonly CaseStudy[] = [
     engineering:
       "Postgres was building every post’s card before filtering. Reading ids first took a busy game’s feed from 410–700 ms to a 167 ms median.",
     covers: ["Research", "Prioritization", "Query performance"],
+    image: {
+      src: "/images/log-window.webp",
+      width: 600,
+      height: 836,
+      alt: "Neetter's Add to my games window on iPhone for Ghost of Yotei, with Completed selected.",
+    },
   },
 ];

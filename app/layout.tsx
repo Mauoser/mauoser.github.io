@@ -10,16 +10,15 @@ import "./globals.css";
 // from the site itself: no request to a font service, at build time or in the
 // browser, so a build can't fail on a flaky download.
 //
-// One family, Archivo: a single variable file with a weight and a width axis.
-// The wide, heavy cut sets the headings and the normal width sets the text.
-// Plex Mono, 400 only, sets the small labels, dates and figures.
-const archivo = localFont({
-  src: "../node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2",
+// One family, Inter: a single variable file with a weight axis. The heavy
+// weights set the headings, the regular weight sets the text and the labels.
+// Plex Mono, 400 only, is kept for code and the figures in tables.
+const inter = localFont({
+  src: "../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
   weight: "100 900",
   style: "normal",
   display: "swap",
-  variable: "--font-archivo",
-  declarations: [{ prop: "font-stretch", value: "62% 125%" }],
+  variable: "--font-inter",
 });
 
 const plexMono = localFont({
@@ -50,14 +49,14 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f7f5" },
-    { media: "(prefers-color-scheme: dark)", color: "#0e0f0e" },
+    { media: "(prefers-color-scheme: light)", color: "#f8fafc" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b1120" },
   ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${archivo.variable} ${plexMono.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${inter.variable} ${plexMono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

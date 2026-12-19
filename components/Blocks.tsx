@@ -4,11 +4,11 @@ import { neetter, roomalize, site } from "@/content/site";
 
 import { ArrowRight, ArrowUpRight, WithArrow } from "./Icons";
 
-/** Resume, LinkedIn, Email, GitHub: the same four everywhere. A row of joined
- *  cells, or, with `stack`, a column of them. */
-export function ContactRow({ stack = false }: { stack?: boolean }) {
+/** Resume, LinkedIn, Email, GitHub: the same four everywhere, as one row of
+ *  buttons. Resume is the solid one. */
+export function ContactRow() {
   return (
-    <ul className={stack ? "cells cells--stack" : "cells"} aria-label="Contact and links">
+    <ul className="cells" aria-label="Contact and links">
       <li>
         <a className="cell cell--solid" href="/cv/">
           Resume
@@ -38,23 +38,22 @@ export function ContactRow({ stack = false }: { stack?: boolean }) {
 
 const two = (i: number) => String(i + 1).padStart(2, "0");
 
-/** The three case studies as a numbered index. The first, club events, leads
- *  and says what each half covers. Each row is one link. */
-export function CaseStudyIndex({ headingLevel = 3 }: { headingLevel?: 2 | 3 }) {
-  const Heading = headingLevel === 2 ? "h2" : "h3";
+/** The three case studies as cards, each with a picture from its study. The
+ *  first, club events, also says what each half covers. Each card is one link. */
+export function CaseStudyCards() {
   return (
-    <ol className="index">
+    <ol className="work-cards">
       {caseStudies.map((study, i) => (
-        <li key={study.slug} className={i === 0 ? "index-row index-row--lead" : "index-row"}>
-          <span className="index-num" aria-hidden="true">
-            {two(i)}
-          </span>
-          <div className="index-main">
-            <Heading className="index-title">
+        <li key={study.slug} className="work-card">
+          <div className="work-card-text">
+            <span className="index-num" aria-hidden="true">
+              {two(i)}
+            </span>
+            <h3 className="index-title">
               <a className="row-link" href={study.href}>
                 <WithArrow text={study.title} />
               </a>
-            </Heading>
+            </h3>
             <p className="index-summary">{study.summary}</p>
             {i === 0 && (
               <dl className="index-halves">
@@ -73,6 +72,16 @@ export function CaseStudyIndex({ headingLevel = 3 }: { headingLevel?: 2 | 3 }) {
                 <li key={c}>{c}</li>
               ))}
             </ul>
+          </div>
+          <div className="work-card-shot">
+            <img
+              src={study.image.src}
+              alt={study.image.alt}
+              width={study.image.width}
+              height={study.image.height}
+              loading="lazy"
+              decoding="async"
+            />
           </div>
         </li>
       ))}
