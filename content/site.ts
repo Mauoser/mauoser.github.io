@@ -12,7 +12,7 @@ export const site = {
     "Rei Zhang founded Neetter, a social network for gamers, and takes products from user research to shipped code, across product management and software engineering.",
   location:
     "Based in Boston. Canadian citizen, open to relocating to or working remotely in Canada or the US.",
-  email: "zhang.l5@northeastern.edu",
+  email: "rei@neetter.com",
   linkedin: "https://www.linkedin.com/in/zenrei/",
   github: "https://github.com/Mauoser",
 } as const;
@@ -22,7 +22,7 @@ export const neetter = {
   url: "https://neetter.com",
   dates: "May 2026 – Present",
   oneLine:
-    "A social network for gamers: follow games and people, join clubs, review and track what you play, find players, and discover what to play next.",
+    "A social network for gamers: follow games and people, join clubs, review and track what you play, show off your collection, find players, and discover what to play next.",
   live: "Live on the web, the App Store and Google Play.",
   stack:
     "Next.js, TypeScript, React Native (Expo), Node.js and Express, PostgreSQL with Prisma, Redis, Socket.io, Stripe, Cloudflare R2, Mux",
@@ -50,9 +50,11 @@ export const proof = [
     // packages/shared/src/i18n: 24 language catalogues.
   },
   {
-    figure: "10,000+",
+    figure: "17,000+",
     label: "games in the catalogue, synced from IGDB every night",
-    // services/igdb/sync.ts: the 10,000 most-rated games, plus newer releases.
+    // Neetter's apps/web/src/lib/siteFacts.ts: a production count of 17,050 on
+    // 13 Sep 2026, and the catalogue only grows. The sync is nightly
+    // (docs/architecture.md, igdb-sync).
   },
   {
     figure: "167 ms",

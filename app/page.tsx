@@ -1,4 +1,4 @@
-import { CaseStudyIndex, ContactRow, ProjectList } from "@/components/Blocks";
+import { CaseStudyCards, ContactRow, ProjectList } from "@/components/Blocks";
 import { WithArrow } from "@/components/Icons";
 import { Page } from "@/components/SiteChrome";
 import { pageMeta } from "@/content/meta";
@@ -10,30 +10,38 @@ export default function Home() {
   return (
     <Page current="home">
       <div className="wrap">
-        <section className="hero" aria-labelledby="hero-title">
+        <section className="profile" aria-labelledby="hero-title">
+          <img
+            className="profile-portrait"
+            src="/images/rei.webp"
+            alt="Rei Zhang, smiling, outdoors in a navy jacket."
+            width={480}
+            height={480}
+            fetchPriority="high"
+          />
+          <p className="profile-name">{site.name}</p>
+          <p className="profile-role label">{site.title}</p>
           <h1 id="hero-title" className="display">
             <span className="line">{site.headlineLines[0]}</span>{" "}
             <span className="line">{site.headlineLines[1]}</span>
           </h1>
-          <div className="hero-body">
-            <img
-              className="hero-portrait"
-              src="/images/rei.webp"
-              alt="Rei Zhang, smiling, outdoors in a navy jacket."
-              width={480}
-              height={480}
-              fetchPriority="high"
-            />
-            <div className="hero-text">
-              <p className="lede">
-                <a href={neetter.url}>Neetter</a> is a social network for gamers, live on the web,
-                the App Store and Google Play. I run its research, decide what it builds, and build
-                it: the web app, the iOS and Android apps, and the API behind them.
-              </p>
-              <p className="location">{site.location}</p>
-            </div>
-            <ContactRow stack />
+          <p className="lede">
+            <a href={neetter.url}>Neetter</a> is a social network for gamers, live on the web,
+            the App Store and Google Play. I run its research, decide what it builds, and build
+            it: the web app, the iOS and Android apps, and the API behind them.
+          </p>
+          <p className="location">{site.location}</p>
+          <ContactRow />
+        </section>
+
+        <section className="section" id="case-studies" aria-labelledby="studies-title">
+          <div className="section-head">
+            <h2 id="studies-title" className="h2">
+              Case studies
+            </h2>
+            <p>Each one has a product half and an engineering half. Read either, or both.</p>
           </div>
+          <CaseStudyCards />
         </section>
       </div>
 
@@ -67,16 +75,6 @@ export default function Home() {
               </li>
             ))}
           </ul>
-        </section>
-
-        <section className="section" id="case-studies" aria-labelledby="studies-title">
-          <div className="section-head">
-            <h2 id="studies-title" className="h2">
-              Case studies
-            </h2>
-            <p>Each one has a product half and an engineering half. Read either, or both.</p>
-          </div>
-          <CaseStudyIndex />
         </section>
 
         <section className="section" id="projects" aria-labelledby="projects-title">

@@ -1,5 +1,6 @@
 import { Page } from "@/components/SiteChrome";
 import { pageMeta } from "@/content/meta";
+import { site } from "@/content/site";
 
 export const metadata = pageMeta({
   title: "CV",
@@ -18,7 +19,7 @@ export default function CV() {
             <h1 className="h1">Rei Zhang</h1>
             <p className="cv-contact">
               <a href="tel:+17815261296">(781) 526-1296</a> |{" "}
-              <a href="mailto:zhang.l5@northeastern.edu">zhang.l5@northeastern.edu</a> | Boston, MA
+              <a href={`mailto:${site.email}`}>{site.email}</a> | Boston, MA
               | <a href="https://zenrei.me">zenrei.me</a> |{" "}
               <a href="https://linkedin.com/in/zenrei">linkedin.com/in/zenrei</a>
             </p>
