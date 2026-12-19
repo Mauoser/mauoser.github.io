@@ -1,3 +1,5 @@
+import { Moon, Sun } from "./Icons";
+
 /**
  * One button: dark theme on or off. It needs no React: the inline script in
  * the layout's <head> applies a saved choice before the first paint (so the
@@ -5,14 +7,15 @@
  * aria-pressed true to what is showing. So it works the moment the page draws,
  * before any JavaScript bundle has loaded. With no choice saved, the site
  * follows the operating system; choosing what the system already shows clears
- * the choice. It reads as a checkbox: the word "Dark" and a square that CSS
- * fills while the dark theme shows.
+ * the choice. It shows a moon while the light theme shows and a sun while the
+ * dark theme shows; CSS picks which, from the same signals the script reads.
+ * Its name stays "Dark theme" and aria-pressed says whether that is on.
  */
 export function ThemeToggle() {
   return (
     <button type="button" className="theme-toggle" aria-label="Dark theme" suppressHydrationWarning>
-      <span className="toggle-box" aria-hidden="true" />
-      <span aria-hidden="true">Dark</span>
+      <Moon />
+      <Sun />
     </button>
   );
 }

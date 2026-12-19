@@ -1,5 +1,6 @@
-/** The site's few icons: arrows only, on one 24-unit grid with one 1.6 stroke.
- *  Each is decorative (aria-hidden): the text beside it carries the meaning. */
+/** The site's few icons: arrows, and the sun and moon of the theme button, on
+ *  one 24-unit grid with one 1.6 stroke. Each is decorative (aria-hidden): the
+ *  text beside it, or its button's label, carries the meaning. */
 
 type IconProps = { className?: string };
 
@@ -49,6 +50,25 @@ export function ArrowUpRight({ className = "arrow" }: IconProps) {
   return (
     <Svg className={className}>
       <path d="M7 17L17 7M9 7h8v8" />
+    </Svg>
+  );
+}
+
+/** Shown in the light theme: the button turns the dark theme on. */
+export function Moon({ className = "theme-icon theme-icon--moon" }: IconProps) {
+  return (
+    <Svg className={className}>
+      <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
+    </Svg>
+  );
+}
+
+/** Shown in the dark theme: the button turns the light theme back on. */
+export function Sun({ className = "theme-icon theme-icon--sun" }: IconProps) {
+  return (
+    <Svg className={className}>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" />
     </Svg>
   );
 }
