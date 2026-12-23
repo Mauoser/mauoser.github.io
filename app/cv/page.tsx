@@ -20,9 +20,11 @@ export default function CV() {
             <h1 className="h1">Rei Zhang</h1>
             <p className="cv-contact">
               <a href="tel:+17815261296">(781) 526-1296</a> |{" "}
-              <a href={`mailto:${site.email}`}>{site.email}</a> | Boston, MA
-              | <a href="https://zenrei.me">zenrei.me</a> |{" "}
-              <a href="https://linkedin.com/in/zenrei" {...newTab}>linkedin.com/in/zenrei</a>
+              <a href={`mailto:${site.email}`}>{site.email}</a> | Boston, MA |{" "}
+              <a href="https://zenrei.me">zenrei.me</a> |{" "}
+              <a href="https://linkedin.com/in/zenrei" {...newTab}>
+                linkedin.com/in/zenrei
+              </a>
             </p>
           </header>
 
@@ -62,20 +64,23 @@ export default function CV() {
             <div className="cv-item">
               <div className="cv-item-head">
                 <p className="role-title">
-                  Neetter — <a href="https://neetter.com" {...newTab}>neetter.com</a>
+                  Neetter —{" "}
+                  <a href="https://neetter.com" {...newTab}>
+                    neetter.com
+                  </a>
                 </p>
                 <p className="role-dates">May 2026 – Present</p>
               </div>
               <p className="role-org">Founder · Product &amp; Engineering</p>
               <p className="meta">
-                Next.js, TypeScript, React Native (Expo), Node.js/Express, PostgreSQL/Prisma,
-                Redis, Socket.io, Stripe
+                Next.js, TypeScript, React Native (Expo), Node.js/Express, PostgreSQL/Prisma, Redis,
+                Socket.io, Stripe
               </p>
               <ul>
                 <li>
                   Founded and launched Neetter, a social network for gamers where people can follow
-                  games and other people, join communities, share reviews, track what they play,
-                  and discover what to play next.
+                  games and other people, join communities, share reviews, track what they play, and
+                  discover what to play next.
                 </li>
                 <li>
                   Designed and built the product end-to-end as a solo founder across web, iOS,
@@ -140,6 +145,26 @@ export default function CV() {
                 </li>
               </ul>
             </div>
+            <div className="cv-item">
+              <div className="cv-item-head">
+                <p className="role-title">
+                  Game Time Tokyo —{" "}
+                  <a href="https://www.meetup.com/gametimetokyo/" {...newTab}>
+                    meetup.com/gametimetokyo
+                  </a>{" "}
+                  — Tokyo, Japan
+                </p>
+                <p className="role-dates">Aug 2024 – Aug 2025</p>
+              </div>
+              <p className="role-org">Co-founder &amp; Co-organizer</p>
+              <ul>
+                <li>
+                  Co-founded a gaming meetup built around video game LAN parties, and co-organized
+                  and hosted its events.
+                </li>
+                <li>In one year, grew it to 582 members, with 138 ratings averaging 4.9 stars.</li>
+              </ul>
+            </div>
           </section>
 
           <section className="cv-section" aria-labelledby="cv-projects">
@@ -147,7 +172,10 @@ export default function CV() {
             <div className="cv-item">
               <div className="cv-item-head">
                 <p className="role-title">
-                  Roomalize — <a href="https://roomalize.vercel.app" {...newTab}>roomalize.vercel.app</a>
+                  Roomalize —{" "}
+                  <a href="https://roomalize.vercel.app" {...newTab}>
+                    roomalize.vercel.app
+                  </a>
                 </p>
                 <p className="role-dates">Jan 2026 – Apr 2026</p>
               </div>

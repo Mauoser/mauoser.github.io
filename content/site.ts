@@ -39,6 +39,21 @@ export const roomalize = {
 } as const;
 
 /**
+ * Game Time Tokyo, the gaming meetup Rei co-founded in Tokyo. Every figure is
+ * from Rei's own year running it, Aug 2024 – Aug 2025, on its Meetup page
+ * (Rei confirmed both, 22 Dec 2026).
+ */
+export const gameTimeTokyo = {
+  name: "Game Time Tokyo",
+  url: "https://www.meetup.com/gametimetokyo/",
+  role: "Co-founder & Co-organizer",
+  place: "Tokyo, Japan",
+  dates: "Aug 2024 – Aug 2025",
+  oneLine: "A gaming meetup in Tokyo built around video game LAN parties.",
+  result: "In one year it grew to 582 members, with 138 ratings averaging 4.9 stars.",
+} as const;
+
+/**
  * The proof strip. Each figure is checked against its source, written beside
  * it, before it goes on the page. Nothing here is a user, revenue or growth
  * number.
@@ -58,7 +73,8 @@ export const proof = [
   },
   {
     figure: "167 ms",
-    label: "server time for a busy game’s feed after one query change, down from 410–\u2060700\u00a0ms",
+    label:
+      "server time for a busy game’s feed after one query change, down from 410–\u2060700\u00a0ms",
     // Production request logs, 8 Nov 2026: warm median after the ids-first read.
   },
   {

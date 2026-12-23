@@ -62,6 +62,10 @@ const bullets: Readonly<Record<string, readonly string[]>> = {
     "Delivered 150+ conversational and business English lessons to working professionals and students.",
     "Adapted instruction to individual goals and learning styles, strengthening communication skills and learner confidence.",
   ],
+  "Game Time Tokyo": [
+    "Co-founded a gaming meetup built around video game LAN parties, and co-organized and hosted its events.",
+    "In one year, grew it to 582 members, with 138 ratings averaging 4.9 stars.",
+  ],
 };
 
 export default function ProductPage() {
