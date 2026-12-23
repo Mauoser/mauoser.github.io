@@ -1,11 +1,27 @@
 import { CaseStudyCards, ContactRow, ProjectList } from "@/components/Blocks";
-import { WithArrow } from "@/components/Icons";
+import { ArrowUpRight, WithArrow } from "@/components/Icons";
 import { Page } from "@/components/SiteChrome";
 import { pageMeta } from "@/content/meta";
-import { neetter, proof, site } from "@/content/site";
+import { gameTimeTokyo, neetter, proof, site } from "@/content/site";
 import { newTab } from "@/components/newTab";
 
 export const metadata = pageMeta({ description: site.description, path: "/" });
+
+/** Game Time Tokyo's events, from its Meetup album. */
+const GTT_PHOTOS = [
+  {
+    src: "/images/gtt/game-night-group.webp",
+    alt: "Game Time Tokyo members smiling for a group selfie, each holding up a Nintendo Switch, at a game night on July 19, 2025.",
+  },
+  {
+    src: "/images/gtt/lan-party-room.webp",
+    alt: "A Game Time Tokyo LAN party: monitors and Switch consoles along two tables, players seated behind them, and a bracket of game cards on the whiteboard.",
+  },
+  {
+    src: "/images/gtt/playing-together.webp",
+    alt: "Four players side by side on folding chairs, controllers and an arcade stick in hand, laughing at the screen.",
+  },
+] as const;
 
 export default function Home() {
   return (
@@ -27,9 +43,12 @@ export default function Home() {
             <span className="line">{site.headlineLines[1]}</span>
           </h1>
           <p className="lede">
-            <a href={neetter.url} {...newTab}>Neetter</a> is a social network for gamers, live on the web,
-            the App Store and Google Play. I run its research, decide what it builds, and build
-            it: the web app, the iOS and Android apps, and the API behind them.
+            <a href={neetter.url} {...newTab}>
+              Neetter
+            </a>{" "}
+            is a social network for gamers, live on the web, the App Store and Google Play. I run
+            its research, decide what it builds, and build it: the web app, the iOS and Android
+            apps, and the API behind them.
           </p>
           <p className="location">{site.location}</p>
           <ContactRow />
@@ -40,7 +59,10 @@ export default function Home() {
             <h2 id="studies-title" className="h2">
               Case studies
             </h2>
-            <p>Product and engineering decisions from shipped work, plus a full UX design and research case study.</p>
+            <p>
+              Product and engineering decisions from shipped work, plus a full UX design and
+              research case study.
+            </p>
           </div>
           <CaseStudyCards />
         </section>
@@ -85,6 +107,42 @@ export default function Home() {
             </h2>
           </div>
           <ProjectList />
+        </section>
+
+        <section className="section" id="game-time-tokyo" aria-labelledby="gtt-title">
+          <div className="section-head">
+            <h2 id="gtt-title" className="h2">
+              {gameTimeTokyo.name}
+            </h2>
+            <p>
+              Before Neetter, I co-founded Game Time Tokyo, a gaming meetup built around video game
+              LAN parties. {gameTimeTokyo.result} Hosting it taught me that one game in common is
+              enough to get strangers talking, which is what Neetter is built on.
+            </p>
+          </div>
+          <ul className="gallery">
+            {GTT_PHOTOS.map((photo) => (
+              <li key={photo.src} className="project-shot">
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={1600}
+                  height={1200}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+            ))}
+          </ul>
+          <p className="meta">
+            {gameTimeTokyo.role} · {gameTimeTokyo.place} · {gameTimeTokyo.dates}
+          </p>
+          <p className="inline-links">
+            <a className="text-link" href={gameTimeTokyo.url} {...newTab}>
+              Game Time Tokyo on Meetup
+              <ArrowUpRight />
+            </a>
+          </p>
         </section>
       </div>
     </Page>

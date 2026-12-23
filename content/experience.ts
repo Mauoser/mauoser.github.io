@@ -1,4 +1,6 @@
 /** Roles and schooling, as the CV states them. Dates are the CV's. */
+import { gameTimeTokyo } from "./site";
+
 export interface Role {
   title: string;
   org: string;
@@ -26,6 +28,13 @@ export const roles: readonly Role[] = [
     org: "Gaba Corporation",
     place: "Tokyo, Japan",
     dates: "Jan 2025 – Aug 2025",
+  },
+  {
+    title: gameTimeTokyo.role,
+    org: gameTimeTokyo.name,
+    orgUrl: gameTimeTokyo.url,
+    place: gameTimeTokyo.place,
+    dates: gameTimeTokyo.dates,
   },
 ];
 

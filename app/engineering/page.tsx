@@ -22,7 +22,8 @@ const stack: readonly { term: string; detail: string }[] = [
   { term: "Data", detail: "PostgreSQL with Prisma, and Redis." },
   {
     term: "Media and payments",
-    detail: "Cloudflare R2 for storage, Mux for video, Stripe, and Apple and Google in-app purchases.",
+    detail:
+      "Cloudflare R2 for storage, Mux for video, Stripe, and Apple and Google in-app purchases.",
   },
 ];
 
@@ -78,6 +79,9 @@ const bullets: Readonly<Record<string, readonly string[]>> = {
   "Gaba Corporation": [
     "Delivered 150+ conversational and business English lessons to working professionals and students.",
   ],
+  "Game Time Tokyo": [
+    "Co-founded a gaming meetup built around video game LAN parties; in one year it grew to 582 members, with 138 ratings averaging 4.9 stars.",
+  ],
 };
 
 export default function EngineeringPage() {
@@ -87,9 +91,9 @@ export default function EngineeringPage() {
         <header className="page-head">
           <h1 className="h1">Engineering work</h1>
           <p className="lede">
-            I build across the stack: a Next.js web app, React Native apps for iOS and Android,
-            and the Node.js API and PostgreSQL database behind them, in one TypeScript monorepo.
-            Each case study below opens on its engineering half.
+            I build across the stack: a Next.js web app, React Native apps for iOS and Android, and
+            the Node.js API and PostgreSQL database behind them, in one TypeScript monorepo. Each
+            case study below opens on its engineering half.
           </p>
           <ContactRow />
         </header>
@@ -143,9 +147,7 @@ export default function EngineeringPage() {
             </h2>
           </div>
           <div className="prose">
-            <p>
-              Neetter’s code is private. Roomalize, and this site, are public on GitHub.
-            </p>
+            <p>Neetter’s code is private. Roomalize, and this site, are public on GitHub.</p>
             <p>
               <a className="text-link" href={site.github} {...newTab}>
                 github.com/Mauoser

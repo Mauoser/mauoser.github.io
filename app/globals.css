@@ -611,7 +611,6 @@ main {
   display: flex;
 }
 
-
 .cell {
   display: inline-flex;
   align-items: center;
@@ -655,7 +654,6 @@ main {
   border-color: var(--on-tint);
   color: var(--on-accent);
 }
-
 
 /* ---------- Home: a centred profile ---------- */
 
@@ -1217,6 +1215,28 @@ main {
   aspect-ratio: 5 / 3;
   object-fit: cover;
   object-position: top;
+}
+
+/* Game Time Tokyo's photos: the project shots' frame, three across from the
+   projects' own breakpoint, each photo whole at its 4:3. */
+.gallery {
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.gallery .project-shot {
+  margin-bottom: 0;
+}
+.gallery .project-shot img {
+  aspect-ratio: 4 / 3;
+  object-position: center;
+}
+@media (min-width: 760px) {
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .project > h2,

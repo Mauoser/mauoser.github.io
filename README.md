@@ -6,17 +6,17 @@ GitHub Actions from `master`.
 
 ## Pages
 
-| Path | What |
-| --- | --- |
-| `/` | Home: headline, contact, proof strip, case studies, projects |
-| `/product/` | For product readers: case studies (product and UX), how I work, experience |
-| `/engineering/` | For engineering readers: case studies (engineering halves), stack, experience |
-| `/work/club-events/` | Case study, with `#product` and `#engineering` |
-| `/work/bring-your-games/` | Case study, with `#product` and `#engineering` |
-| `/work/usability-study/` | Case study, with `#product` and `#engineering` |
-| `/work/neetter-ux-case-study/` | Course UX case study, from early research to the refined prototype |
-| `/cv/` | The CV |
-| `/portfolio/` | The projects, kept at the old site's address |
+| Path                           | What                                                                          |
+| ------------------------------ | ----------------------------------------------------------------------------- |
+| `/`                            | Home: headline, contact, proof strip, case studies, projects, Game Time Tokyo |
+| `/product/`                    | For product readers: case studies (product and UX), how I work, experience    |
+| `/engineering/`                | For engineering readers: case studies (engineering halves), stack, experience |
+| `/work/club-events/`           | Case study, with `#product` and `#engineering`                                |
+| `/work/bring-your-games/`      | Case study, with `#product` and `#engineering`                                |
+| `/work/usability-study/`       | Case study, with `#product` and `#engineering`                                |
+| `/work/neetter-ux-case-study/` | Course UX case study, from early research to the refined prototype            |
+| `/cv/`                         | The CV                                                                        |
+| `/portfolio/`                  | The projects, kept at the old site's address                                  |
 
 `/resume/`, `/about/`, `/portfolio/neetter/` and `/portfolio/portfolio-2/` are old addresses
 that move on to their new pages.
